@@ -1,8 +1,7 @@
 """
 Phase I: In-Memory Console Todo App
 
-A clean, professional, and user-friendly command-line Todo application built strictly according to 
-"Evolution of Todo" hackathon requirements. All data is stored in-memory only (lost on exit).
+A clean, professional, and user-friendly command-line Todo application.
 
 Features:
 - Add Task (title + optional description)
@@ -11,7 +10,6 @@ Features:
 - Delete Task
 - Toggle Complete/Incomplete
 
-Enhanced with ANSI colors and bold formatting for a modern terminal experience.
 """
 
 from typing import Optional
